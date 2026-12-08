@@ -286,6 +286,6 @@ This project is intended for academic and research purposes. See the `LICENSE` f
 
 ---
 
-\<p align="center">
-&#x20; \<b>Developed with ❤️ for AI-assisted healthcare research.\</b>
-\</p>
+<p align="center">
+  <b>Developed with ❤️ for AI-assisted healthcare research.</b>
+</p>
