@@ -1,14 +1,29 @@
+
 # 🫁 PneumoGuard
 
 ### AI-Powered Pneumonia Detection & Clinical Decision Support System
 
-\<p align="center">   An academic AI-powered clinical decision support platform combining chest X-ray analysis, deep learning, explainable AI, and clinical risk assessment. \</p>
+<p align="center">
+  An academic AI-powered clinical decision support platform combining chest X-ray analysis, deep learning, explainable AI, and clinical risk assessment.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Academic%20Project-orange?style=for-the-badge](https://img.shields.io/badge/Project-Academic%20Project-orange?style=for-the-badge)" alt="Academic Project" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-blue?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-blue?style=for-the-badge)" alt="In Development" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" alt="License" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Academic%20Project-orange?style=for-the-badge" alt="Academic Project" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-blue?style=for-the-badge" alt="In Development" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Django-Backend-092E20?logo=django&logoColor=white](https://img.shields.io/badge/Django-Backend-092E20?logo=django\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?logo=tensorflow\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/XGBoost-Machine%20Learning-EC6B23](https://img.shields.io/badge/XGBoost-Machine%20Learning-EC6B23)" />   \<img src="[https://img.shields.io/badge/Clerk-Authentication-6C47FF?logo=clerk&logoColor=white](https://img.shields.io/badge/Clerk-Authentication-6C47FF?logo=clerk\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Django-Backend-092E20?logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-Machine%20Learning-EC6B23" />
+  <img src="https://img.shields.io/badge/Clerk-Authentication-6C47FF?logo=clerk&logoColor=white" />
+</p>
 
 ---
+
 
 ## 📌 Overview
 
