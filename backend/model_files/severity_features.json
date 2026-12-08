@@ -1,0 +1,17 @@
+[
+  "age",
+  "cough",
+  "fever",
+  "dyspnea",
+  "chest_pain",
+  "sputum",
+  "temperature",
+  "heart_rate",
+  "respiratory_rate",
+  "systolic_bp",
+  "diastolic_bp",
+  "urea_mmol_l",
+  "curb65_score",
+  "ed_acuity",
+  "oxygen_saturation"
+]

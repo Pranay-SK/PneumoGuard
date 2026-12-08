@@ -1,0 +1,16 @@
+{
+    "model_name": "PneumoGuard Model 2B",
+    "architecture": "DenseNet121",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "classes": [
+        "NORMAL",
+        "BACTERIAL",
+        "VIRAL"
+    ],
+    "preprocessing": "DenseNet121 preprocess_input",
+    "model_format": ".keras"
+}

@@ -1,0 +1,69 @@
+{
+    "model": "DenseNet121",
+    "experiment": "PneumoGuard Model 2B",
+    "input_size": [
+        224,
+        224,
+        3
+    ],
+    "preprocessing": "tf.image.resize (bilinear) + keras.applications.densenet.preprocess_input (torch mode)",
+    "classes": [
+        "NORMAL",
+        "BACTERIAL",
+        "VIRAL"
+    ],
+    "test_samples": 698,
+    "test_loss": 0.44580796360969543,
+    "test_accuracy": 0.7951289415359497,
+    "test_top2_accuracy": 0.9856733679771423,
+    "classification_report": {
+        "NORMAL": {
+            "precision": 0.9508196721311475,
+            "recall": 0.9456521739130435,
+            "f1-score": 0.9482288828337875,
+            "support": 184.0
+        },
+        "BACTERIAL": {
+            "precision": 0.8148148148148148,
+            "recall": 0.7904191616766467,
+            "f1-score": 0.8024316109422492,
+            "support": 334.0
+        },
+        "VIRAL": {
+            "precision": 0.612565445026178,
+            "recall": 0.65,
+            "f1-score": 0.6307277628032345,
+            "support": 180.0
+        },
+        "accuracy": 0.7951289398280802,
+        "macro avg": {
+            "precision": 0.7927333106573801,
+            "recall": 0.79535711186323,
+            "f1-score": 0.7937960855264238,
+            "support": 698.0
+        },
+        "weighted avg": {
+            "precision": 0.7985111001790707,
+            "recall": 0.7951289398280802,
+            "f1-score": 0.7965863464193558,
+            "support": 698.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            174,
+            1,
+            9
+        ],
+        [
+            5,
+            264,
+            65
+        ],
+        [
+            4,
+            59,
+            117
+        ]
+    ]
+}

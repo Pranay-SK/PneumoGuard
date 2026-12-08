@@ -1,0 +1,85 @@
+/* Patients page — aligned with the approved PneumoGuard dashboard */
+.patients-page{display:flex;flex-direction:column;gap:18px;min-width:0}
+.patients-page-heading,.patients-directory-header,.patients-history-heading,.patients-history-title,.patients-history-heading-actions{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.patients-page-heading{margin-bottom:2px}
+.patients-eyebrow{display:flex;align-items:center;gap:7px;margin-bottom:7px;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:1.15px}
+.patients-eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px var(--teal-soft)}
+.patients-page-heading h1{margin:0;color:var(--text);font-size:clamp(25px,3vw,31px);letter-spacing:-.8px}
+.patients-page-heading p,.patients-directory-header p,.patients-history-title p{margin:5px 0 0;color:var(--muted);font-size:11px}
+.patients-add-button{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.patients-add-button>span{font-size:17px;line-height:1}
+.patients-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.patients-overview-card{display:flex;align-items:center;gap:12px;min-width:0;padding:16px;border:1px solid var(--border);border-radius:15px;background:var(--surface);box-shadow:0 5px 18px rgba(35,57,105,.035);transition:transform .18s,box-shadow .18s}
+.patients-overview-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(35,57,105,.075)}
+.patients-overview-primary{border-color:color-mix(in srgb,var(--primary) 25%,var(--border))}
+.patients-overview-icon{display:grid;place-items:center;flex:0 0 39px;width:39px;height:39px;border-radius:12px;color:var(--primary);background:var(--blue-soft);font-size:19px}
+.patients-icon-blue{color:#3d70ee;background:#eaf1ff}.patients-icon-purple{color:#9274ed;background:#f0edff}.patients-icon-amber{color:#c48a2d;background:#fff4e7}
+:root[data-theme="dark"] .patients-icon-purple{background:#302b50}:root[data-theme="dark"] .patients-icon-amber{background:#41341f}
+.patients-overview-card>div:last-child{display:flex;flex-direction:column;min-width:0}
+.patients-overview-card span{color:var(--muted);font-size:9px}
+.patients-overview-card strong{margin-top:3px;color:var(--text);font-size:23px;line-height:1.15;letter-spacing:-.6px}
+.patients-overview-card small{margin-top:4px;color:var(--muted);font-size:8px}
+.patients-directory-panel,.patients-history-panel{min-width:0;padding:19px;border:1px solid var(--border);border-radius:16px;background:var(--surface);box-shadow:0 6px 22px rgba(35,57,105,.035)}
+.patients-directory-header{margin-bottom:15px}
+.patients-directory-header h2,.patients-history-title h2{margin:0;color:var(--text);font-size:15px;letter-spacing:-.2px}
+.patients-record-count,.patients-xray-total{padding:6px 9px;border:1px solid var(--border);border-radius:20px;color:var(--muted);background:var(--surface-soft);font-size:9px;white-space:nowrap}
+.patients-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:15px}
+.patients-search{display:flex;align-items:center;flex:1;gap:9px;min-width:150px;height:40px;padding:0 12px;border:1px solid var(--border);border-radius:10px;color:var(--muted);background:var(--surface-soft);transition:border-color .18s,box-shadow .18s}
+.patients-search:focus-within{border-color:color-mix(in srgb,var(--primary) 55%,var(--border));box-shadow:0 0 0 3px color-mix(in srgb,var(--primary) 10%,transparent)}
+.patients-search>span{font-size:19px;line-height:1}
+.patients-search input{flex:1;min-width:0;border:0;outline:0;color:var(--text);background:transparent;font:inherit;font-size:10px}
+.patients-search input::placeholder{color:var(--muted);opacity:.85}
+.patients-search button{width:23px;height:23px;border:0;border-radius:6px;color:var(--muted);background:transparent;font-size:17px;cursor:pointer}
+.patients-filter{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:9px}
+.patients-filter select{height:40px;padding:0 28px 0 10px;border:1px solid var(--border);border-radius:10px;color:var(--text);background:var(--surface);font:inherit;font-size:10px;cursor:pointer}
+.patients-table-wrap{width:100%;overflow-x:auto}
+.patients-directory-table{width:100%;border-collapse:separate;border-spacing:0;text-align:left;white-space:nowrap}
+.patients-directory-table th{padding:11px 12px;color:var(--muted);background:var(--surface-soft);font-size:9px;font-weight:700;letter-spacing:.25px}
+.patients-directory-table th:first-child{border-radius:9px 0 0 9px}.patients-directory-table th:last-child{border-radius:0 9px 9px 0}
+.patients-directory-table td{padding:12px;border-bottom:1px solid var(--border);color:var(--text);font-size:10px}
+.patients-directory-table tbody tr:last-child td{border-bottom:0}.patients-directory-table tbody tr{transition:background .15s}.patients-directory-table tbody tr:hover{background:var(--surface-soft)}
+.patients-person-cell{display:flex;align-items:center;gap:9px}
+.patients-person-avatar{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;border-radius:10px;color:var(--primary);background:var(--blue-soft);font-size:10px;font-weight:800}
+.patients-person-cell strong,.patients-person-cell small{display:block}.patients-person-cell strong{color:var(--text);font-size:10px}.patients-person-cell small{margin-top:3px;color:var(--muted);font-size:8px}
+.patients-id-chip{padding:5px 7px;border:1px solid var(--border);border-radius:6px;color:var(--muted);background:var(--surface-soft);font-size:9px}
+.patients-gender-tag{color:var(--muted)}.patients-actions-heading{text-align:right}
+.patients-row-actions{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.patients-action-button,.patients-delete-action,.patients-secondary-button,.patients-close-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:30px;padding:0 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font:inherit;font-size:9px;font-weight:650;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.patients-action-button:hover,.patients-secondary-button:hover,.patients-close-button:hover{transform:translateY(-1px);border-color:var(--primary);background:var(--blue-soft)}
+.patients-assessment-action{color:var(--primary)}.patients-history-action{color:var(--teal)}
+.patients-delete-action{width:30px;padding:0;color:#d45c68;font-size:17px}.patients-delete-action:hover{border-color:#e7a1a8;background:#fff0f1}
+.patients-loading,.patients-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:205px;padding:28px 16px;text-align:center}
+.patients-loading strong,.patients-empty h3{margin:10px 0 0;color:var(--text);font-size:12px}
+.patients-loading p,.patients-empty p{max-width:390px;margin:6px 0 14px;color:var(--muted);font-size:10px;line-height:1.6}
+.patients-spinner{width:23px;height:23px;border:2px solid var(--border);border-top-color:var(--primary);border-radius:50%;animation:patients-spin .75s linear infinite}
+@keyframes patients-spin{to{transform:rotate(360deg)}}
+.patients-empty-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;color:var(--primary);background:var(--blue-soft);font-size:23px}
+.patients-empty-compact{min-height:150px}.patients-secondary-button{min-height:34px;padding:0 13px}
+.patients-alert{display:flex;align-items:center;gap:10px;padding:11px 13px;border:1px solid #efc4c8;border-radius:10px;color:#a53d49;background:#fff4f4;font-size:10px}
+.patients-alert>span{display:grid;place-items:center;flex:0 0 19px;height:19px;border-radius:50%;color:white;background:#d45c68;font-weight:800}
+.patients-alert button{margin-left:auto;border:0;color:#a53d49;background:transparent;font:inherit;font-weight:800;cursor:pointer}
+.patients-history-panel{display:flex;flex-direction:column;gap:16px}
+.patients-history-heading{padding-bottom:14px;border-bottom:1px solid var(--border)}
+.patients-history-title{justify-content:flex-start}
+.patients-history-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;color:var(--teal);background:var(--teal-soft);font-size:19px}
+.patients-history-heading-actions{flex-wrap:wrap;justify-content:flex-end}.patients-close-button{min-height:32px}.patients-close-button span{font-size:16px}
+.patients-xray-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.patients-xray-card{min-width:0;overflow:hidden;padding:13px;border:1px solid var(--border);border-radius:13px;background:var(--surface-soft)}
+.patients-xray-card-heading,.patients-prediction-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.patients-xray-label{color:var(--muted);font-size:8px;font-weight:800;letter-spacing:.8px}
+.patients-xray-card-heading h3{margin:3px 0 0;color:var(--text);font-size:12px}
+.patients-xray-date{color:var(--muted);font-size:8px;text-align:right}
+.patients-xray-image{display:grid;place-items:center;min-height:170px;margin-top:12px;overflow:hidden;border:1px solid var(--border);border-radius:9px;background:#111827}
+.patients-xray-image img,.patients-gradcam-block img{display:block;width:100%;max-height:260px;object-fit:contain}
+.patients-image-placeholder{display:flex;align-items:center;justify-content:center;gap:8px;min-height:130px;padding:15px;color:var(--muted);background:var(--surface);font-size:9px;text-align:center}
+.patients-prediction-heading{margin:13px 0 9px}.patients-prediction-heading h4,.patients-gradcam-block h4{margin:0;color:var(--text);font-size:10px}
+.patients-model-tag{padding:4px 7px;border-radius:20px;color:var(--primary);background:var(--blue-soft);font-size:8px}
+.patients-prediction-data{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.patients-prediction-data>div{display:flex;flex-direction:column;gap:4px;padding:9px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}
+.patients-prediction-data span{color:var(--muted);font-size:8px}.patients-prediction-data strong{color:var(--text);font-size:10px;overflow-wrap:anywhere}
+.patients-gradcam-block{margin-top:13px}.patients-gradcam-block h4{margin-bottom:8px}
+.patients-gradcam-block img{border:1px solid var(--border);border-radius:9px;background:#111827}
+.patients-gradcam-block p,.patients-no-prediction{color:var(--muted);font-size:8px;line-height:1.55}
+.patients-history-loading{min-height:150px}
+@media(max-width:1050px){.patients-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.patients-directory-table{min-width:850px}}
+@media(max-width:650px){.patients-page-heading,.patients-directory-header,.patients-history-heading{align-items:flex-start;flex-direction:column}.patients-add-button{align-self:flex-start}.patients-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.patients-overview-card{gap:8px;padding:11px}.patients-overview-icon{flex-basis:32px;width:32px;height:32px}.patients-overview-card strong{font-size:19px}.patients-toolbar{align-items:stretch;flex-direction:column}.patients-filter{justify-content:space-between}.patients-filter select{flex:1}.patients-history-heading-actions{width:100%;justify-content:space-between}.patients-directory-panel,.patients-history-panel{padding:13px}}
